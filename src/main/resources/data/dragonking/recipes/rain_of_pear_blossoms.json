@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "TTT",
+    "DBD",
+    " R "
+  ],
+  "key": {
+    "T": { "item": "dragonking:thousand_forged_deep_silver" },
+    "D": { "item": "dragonking:deep_silver_ingot" },
+    "B": { "item": "dragonking:beast_soul_crystal" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": { "item": "dragonking:rain_of_pear_blossoms" }
+}

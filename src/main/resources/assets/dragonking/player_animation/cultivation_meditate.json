@@ -1,0 +1,40 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "cultivation_meditate": {
+      "loop": true,
+      "animation_length": 2.4,
+      "bones": {
+        "body": {
+          "position": {
+            "0.0": { "vector": [0, -4, 0], "easing": "INOUTSINE" },
+            "1.2": { "vector": [0, -3.1, 0], "easing": "INOUTSINE" },
+            "2.4": { "vector": [0, -4, 0], "easing": "INOUTSINE" }
+          }
+        },
+        "head": {
+          "rotation": [3, 0, 0]
+        },
+        "torso": {
+          "rotation": {
+            "0.0": { "vector": [4, 0, 0], "easing": "INOUTSINE" },
+            "1.2": { "vector": [1, 0, 0], "easing": "INOUTSINE" },
+            "2.4": { "vector": [4, 0, 0], "easing": "INOUTSINE" }
+          }
+        },
+        "right_arm": {
+          "rotation": [-44, 18, 12]
+        },
+        "left_arm": {
+          "rotation": [-44, -18, -12]
+        },
+        "right_leg": {
+          "rotation": [-76, 36, -16]
+        },
+        "left_leg": {
+          "rotation": [-76, -36, 16]
+        }
+      }
+    }
+  }
+}

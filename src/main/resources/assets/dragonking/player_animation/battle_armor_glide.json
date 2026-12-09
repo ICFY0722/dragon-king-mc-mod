@@ -1,0 +1,33 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "battle_armor_glide": {
+      "loop": true,
+      "animation_length": 1.2,
+      "bones": {
+        "torso": {
+          "rotation": {
+            "0.0": { "vector": [26, 0, 0], "easing": "INOUTSINE" },
+            "0.60": { "vector": [23, 0, 0], "easing": "INOUTSINE" },
+            "1.20": { "vector": [26, 0, 0], "easing": "INOUTSINE" }
+          }
+        },
+        "head": {
+          "rotation": [-22, 0, 0]
+        },
+        "right_arm": {
+          "rotation": [32, 0, 28]
+        },
+        "left_arm": {
+          "rotation": [32, 0, -28]
+        },
+        "right_leg": {
+          "rotation": [20, 0, 6]
+        },
+        "left_leg": {
+          "rotation": [20, 0, -6]
+        }
+      }
+    }
+  }
+}

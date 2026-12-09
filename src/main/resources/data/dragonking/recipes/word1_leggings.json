@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "MCM",
+    "M M"
+  ],
+  "key": {
+    "M": {
+      "item": "dragonking:thousand_forged_deep_silver"
+    },
+    "C": {
+      "item": "dragonking:beast_soul_crystal"
+    }
+  },
+  "result": {
+    "item": "dragonking:word1_leggings"
+  }
+}

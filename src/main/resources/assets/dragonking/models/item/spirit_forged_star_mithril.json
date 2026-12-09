@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dragonking:item/spirit_forged_star_mithril"
+  }
+}

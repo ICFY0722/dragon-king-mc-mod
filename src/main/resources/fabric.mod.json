@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "dragonking",
+  "version": "${version}",
+  "name": "斗罗大陆Ⅲ：龙王传说 (Unofficial Fan Mod)",
+  "description": "Unofficial open-source fan mod for Douluo Dalu III: Legend of the Dragon King. Features Blue Silver & Golden Dragon martial souls, 26 spirit beasts, Battle Armor, Mecha, Spirit Forging, Tang Sect arts, 15-chapter story, and Douluo Continent worldgen.",
+  "license": "MIT",
+  "authors": ["ICFY"],
+  "contact": {
+    "homepage": "https://github.com/ICFY0722/dragon-king-mc-mod",
+    "sources": "https://github.com/ICFY0722/dragon-king-mc-mod",
+    "issues": "https://github.com/ICFY0722/dragon-king-mc-mod/issues"
+  },
+  "icon": "assets/dragonking/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.dragonking.DragonKingMod"],
+    "client": ["com.dragonking.client.DragonKingClientMod"]
+  },
+  "mixins": ["dragonking.mixins.json", {"config": "dragonking.client.mixins.json", "environment": "client"}],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": ">=0.92.12+1.20.1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "dragonking:deep_silver_ore",
+    "dragonking:deepslate_deep_silver_ore",
+    "dragonking:star_mithril_ore",
+    "dragonking:deepslate_star_mithril_ore",
+    "dragonking:astral_titanium_ore",
+    "dragonking:spirit_forge"
+  ]
+}

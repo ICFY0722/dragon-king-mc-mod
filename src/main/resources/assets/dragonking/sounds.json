@@ -1,0 +1,30 @@
+{
+  "ring_ignite": {
+    "subtitle": "subtitles.dragonking.ring_ignite",
+    "sounds": [{ "name": "dragonking:ring_ignite", "stream": false }]
+  },
+  "blue_silver_surge": {
+    "subtitle": "subtitles.dragonking.blue_silver_surge",
+    "sounds": [{ "name": "dragonking:blue_silver_surge", "stream": false }]
+  },
+  "thunder_domain": {
+    "subtitle": "subtitles.dragonking.thunder_domain",
+    "sounds": [{ "name": "dragonking:thunder_domain", "stream": false }]
+  },
+  "golden_dragon_roar": {
+    "subtitle": "subtitles.dragonking.golden_dragon_roar",
+    "sounds": [{ "name": "dragonking:golden_dragon_roar", "stream": false }]
+  },
+  "soul_absorption_complete": {
+    "subtitle": "subtitles.dragonking.soul_absorption_complete",
+    "sounds": [{ "name": "dragonking:soul_absorption_complete", "stream": false }]
+  },
+  "spirit_forge_strike": {
+    "subtitle": "subtitles.dragonking.spirit_forge_strike",
+    "sounds": [{ "name": "dragonking:spirit_forge_strike", "stream": false }]
+  },
+  "spirit_forge_sweet": {
+    "subtitle": "subtitles.dragonking.spirit_forge_sweet",
+    "sounds": [{ "name": "dragonking:spirit_forge_sweet", "stream": false }]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GHG",
+    "ABA",
+    "G G"
+  ],
+  "key": {
+    "G": { "item": "dragonking:soul_forged_titanium" },
+    "H": { "item": "dragonking:living_soul_alloy" },
+    "A": { "item": "dragonking:abyssal_crystal" },
+    "B": { "item": "dragonking:black_mecha_core" }
+  },
+  "result": { "item": "dragonking:red_mecha_core" }
+}

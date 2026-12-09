@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dragonking:item/rain_of_pear_blossoms"
+  }
+}

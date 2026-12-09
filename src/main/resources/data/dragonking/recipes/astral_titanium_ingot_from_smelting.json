@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "dragonking:raw_astral_titanium"
+  },
+  "result": "dragonking:astral_titanium_ingot",
+  "experience": 1.2,
+  "cookingtime": 200
+}

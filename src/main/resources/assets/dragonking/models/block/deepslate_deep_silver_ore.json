@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "dragonking:block/deepslate_deep_silver_ore"
+  }
+}

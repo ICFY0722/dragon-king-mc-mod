@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  M",
+    " S ",
+    "L  "
+  ],
+  "key": {
+    "M": {
+      "item": "dragonking:heaven_forged_dragon_gold"
+    },
+    "S": {
+      "item": "dragonking:silver_dragon_scale"
+    },
+    "L": {
+      "item": "dragonking:living_soul_alloy"
+    }
+  },
+  "result": {
+    "item": "dragonking:silver_dragon_spear"
+  }
+}

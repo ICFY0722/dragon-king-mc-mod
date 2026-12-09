@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LSL",
+    "TCT",
+    "LRL"
+  ],
+  "key": {
+    "L": { "item": "dragonking:thousand_forged_deep_silver" },
+    "S": { "item": "dragonking:spirit_forged_star_mithril" },
+    "T": { "item": "dragonking:deep_silver_ingot" },
+    "C": { "item": "dragonking:spirit_ring_core" },
+    "R": { "item": "minecraft:redstone_block" }
+  },
+  "result": { "item": "dragonking:black_mecha_core" }
+}

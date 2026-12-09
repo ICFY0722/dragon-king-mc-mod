@@ -1,0 +1,26 @@
+{
+  "type": "dragonking:battle_armor_upgrade",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "MAM",
+    "MCR"
+  ],
+  "key": {
+    "M": {
+      "item": "dragonking:heaven_forged_dragon_gold"
+    },
+    "C": {
+      "item": "dragonking:dragon_seal_crystal"
+    },
+    "A": {
+      "item": "dragonking:word3_chestplate"
+    },
+    "R": {
+      "item": "dragonking:spirit_ring_core"
+    }
+  },
+  "result": {
+    "item": "dragonking:word4_chestplate"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dragonking:item/thousand_forged_deep_silver"
+  }
+}

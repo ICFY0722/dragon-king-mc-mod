@@ -1,0 +1,9 @@
+{
+  "type": "dragonking:douluo_continent",
+  "generator": {
+    "type": "dragonking:douluo_continent",
+    "biome_source": {
+      "type": "dragonking:douluo_continent"
+    }
+  }
+}

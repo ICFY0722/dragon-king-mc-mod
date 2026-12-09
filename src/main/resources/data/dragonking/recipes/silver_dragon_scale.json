@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "dragonking:heaven_forged_dragon_gold" },
+    { "item": "dragonking:abyssal_crystal" },
+    { "item": "dragonking:dragon_seal_crystal" },
+    [
+      { "item": "minecraft:amethyst_shard" },
+      { "item": "minecraft:diamond" }
+    ]
+  ],
+  "result": { "item": "dragonking:silver_dragon_scale" }
+}

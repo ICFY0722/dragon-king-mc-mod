@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dragonking:item/buddha_fury_tang_lotus"
+  }
+}

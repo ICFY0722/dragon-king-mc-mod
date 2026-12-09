@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:apple"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    },
+    {
+      "item": "dragonking:beast_soul_crystal"
+    }
+  ],
+  "result": {
+    "item": "dragonking:spirit_fruit_feast",
+    "count": 2
+  }
+}

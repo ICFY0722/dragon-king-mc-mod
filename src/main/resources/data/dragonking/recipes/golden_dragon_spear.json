@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " GD",
+    " AG",
+    "B  "
+  ],
+  "key": {
+    "G": { "item": "dragonking:heaven_forged_dragon_gold" },
+    "D": { "item": "dragonking:dragon_seal_crystal" },
+    "A": { "item": "dragonking:astral_titanium_ingot" },
+    "B": { "item": "minecraft:blaze_rod" }
+  },
+  "result": { "item": "dragonking:golden_dragon_spear" }
+}

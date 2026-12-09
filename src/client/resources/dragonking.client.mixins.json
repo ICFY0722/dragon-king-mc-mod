@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "com.dragonking.client.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "CameraMixin",
+    "BossHealthOverlayAccessor",
+    "ClientLevelSkyMixin",
+    "FogRendererMixin",
+    "GameRendererMixin",
+    "ShaderInstanceMixin",
+    "PlayerRendererMixin",
+    "BattleArmorTextureMixin",
+    "InventoryArmorPreviewMixin",
+    "ItemInHandRendererMixin",
+    "KeyMappingInputMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

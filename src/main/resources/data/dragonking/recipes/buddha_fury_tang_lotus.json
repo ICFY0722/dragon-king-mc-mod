@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SMS",
+    "LTL",
+    " C "
+  ],
+  "key": {
+    "S": { "item": "dragonking:thousand_forged_deep_silver" },
+    "M": { "item": "dragonking:spirit_forged_star_mithril" },
+    "L": { "item": "dragonking:living_soul_alloy" },
+    "T": { "item": "minecraft:tnt" },
+    "C": { "item": "dragonking:spirit_ring_core" }
+  },
+  "result": { "item": "dragonking:buddha_fury_tang_lotus", "count": 2 }
+}

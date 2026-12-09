@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible problem with the mod.
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Game and mod versions
+      description: Include the mod, Minecraft, Fabric Loader, Fabric API and Java versions, and whether this is single-player or a server.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+      description: Describe what you expected to happen and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include other installed mods or a world seed if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or crash report
+      description: Attach the relevant excerpt or file. Remove credentials and personal information before posting.

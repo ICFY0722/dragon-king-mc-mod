@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to the mod.
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What would this improve?
+      description: Describe the gameplay or contributor need behind your request.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe how the feature would work in the game or project.
+    validations:
+      required: true

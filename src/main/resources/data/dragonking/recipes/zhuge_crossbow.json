@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DCD",
+    "IRI",
+    " D "
+  ],
+  "key": {
+    "D": { "item": "dragonking:deep_silver_ingot" },
+    "C": { "item": "minecraft:crossbow" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": { "item": "dragonking:zhuge_crossbow" }
+}

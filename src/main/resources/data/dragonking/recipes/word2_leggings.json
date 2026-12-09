@@ -1,0 +1,23 @@
+{
+  "type": "dragonking:battle_armor_upgrade",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "MAM",
+    "MCM"
+  ],
+  "key": {
+    "M": {
+      "item": "dragonking:spirit_forged_star_mithril"
+    },
+    "C": {
+      "item": "dragonking:beast_soul_crystal"
+    },
+    "A": {
+      "item": "dragonking:word1_leggings"
+    }
+  },
+  "result": {
+    "item": "dragonking:word2_leggings"
+  }
+}

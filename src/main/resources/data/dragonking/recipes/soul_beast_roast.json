@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:cooked_beef"
+    },
+    {
+      "item": "dragonking:beast_soul_crystal"
+    }
+  ],
+  "result": {
+    "item": "dragonking:soul_beast_roast",
+    "count": 2
+  }
+}

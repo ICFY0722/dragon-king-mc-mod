@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "IAI",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "dragonking:star_mithril_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "A": {
+      "item": "dragonking:astral_titanium_ingot"
+    }
+  },
+  "result": {
+    "item": "dragonking:meteor_iron",
+    "count": 2
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "dragonking:battle_armor_upgrade",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "MAM",
+    "MCM"
+  ],
+  "key": {
+    "M": {
+      "item": "dragonking:soul_forged_titanium"
+    },
+    "C": {
+      "item": "dragonking:dragon_seal_crystal"
+    },
+    "A": {
+      "item": "dragonking:word2_helmet"
+    }
+  },
+  "result": {
+    "item": "dragonking:word3_helmet"
+  }
+}

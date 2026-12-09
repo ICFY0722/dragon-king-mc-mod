@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  T",
+    " C ",
+    "D  "
+  ],
+  "key": {
+    "T": {
+      "item": "dragonking:soul_forged_titanium"
+    },
+    "C": {
+      "item": "dragonking:spirit_ring_core"
+    },
+    "D": {
+      "item": "dragonking:fine_gold"
+    }
+  },
+  "result": {
+    "item": "dragonking:qingtian_spear"
+  }
+}
