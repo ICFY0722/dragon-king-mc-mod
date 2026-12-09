@@ -22,6 +22,15 @@ repositories {
 		}
 		filter { includeGroup "maven.modrinth" }
 	}
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = "JitPack"
+				url = "https://jitpack.io"
+			}
+		}
+		filter { includeGroup "com.github.Virtuoel" }
+	}
 }
 
 loom {
@@ -47,6 +56,7 @@ dependencies {
 	// Jar-in-Jar animation & scaling libraries (bundled cleanly into output mod JAR).
 	include modImplementation("dev.kosmx.player-anim:player-animation-lib-fabric:${project.player_anim_version}")
 	include modImplementation("maven.modrinth:pehkui:${project.pehkui_version}")
+	modLocalRuntime "com.github.Virtuoel:KanosConfig:0.4.1"
 }
 
 processResources {

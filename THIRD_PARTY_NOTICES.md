@@ -7,7 +7,7 @@ The MIT license text below applies to each of these components.
 | Component | Version | Upstream copyright |
 | --- | --- | --- |
 | [Player Animator (`player-animation-lib-fabric`)](https://github.com/KosmX/minecraftPlayerAnimator/blob/1.20/LICENSE) | `1.0.2-rc1+1.20` | Copyright (c) 2022 KosmX |
-| [Pehkui](https://github.com/Virtuoel/Pehkui/blob/3.8.3/LICENSE) | `3.8.3+1.14.4-1.21` | Copyright (c) 2019 - 2024 Virtuoel |
+| [Pehkui](https://github.com/Virtuoel/Pehkui/blob/3.7.8/LICENSE) | `3.7.8+1.14.4-1.20.1` | Copyright (c) 2019 - 2023 Virtuoel |
 | [KanosConfig](https://github.com/Virtuoel/KanosConfig), nested inside Pehkui | `0.4.1` | Copyright (c) 2021 - 2023 Virtuoel |
 
 Player Animator's bundled JAR omits its license file. The upstream copyright and full MIT terms are reproduced here for redistribution. Pehkui and KanosConfig also carry their licenses in their own JARs.
